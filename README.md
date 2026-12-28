@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Mason
 
-🎓 Computer Science graduate passionate about building clean, automated systems that solve real-world problems.  
-📊 Currently working as an Inventory Manager where I've designed and implemented tools for inventory automation, invoice processing, and data analysis.
+🎓 Computer Science graduate passionate about building clean systems that solve real-world problems.  
 
 ---
 
@@ -14,17 +13,6 @@
 ---
 
 ### 🧠 Featured Projects
-- **📥 Invoice Automation Script**  
-  Google Apps Script tool that parses and logs invoice line items for inventory + price analysis  
-  [GitHub Repo](#) – [Demo](#)
-
-- **📦 Inventory Management System**  
-  Google Sheets-based inventory tool with transfer tracking, reorder alerts, and warehouse-level forecasting  
-  [GitHub Repo](#) – [Demo](#)
-
-- **📊 Spend Dashboard (Tableau)**  
-  Dashboard tracking monthly invoice spend and vendor trends  
-  [Live Demo](https://maswindo.github.io/IntelTableau.html)
 
 - **🧠 GenAI Resume Optimizer (Capstone)**  
   AI-based resume enhancer project using GPT-powered logic  
